@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Zadanie 22 - Mariusz Nowicki</title>
+<script language="JavaScript">
+function Pole_now(a_now,b_now)
+{
+    return a_now*b_now;
+}
+
+function obwod_now(a_now,b_now)
+{
+    return 2*a_now+2*b_now;
+}
+
+function oblicz_now()
+{
+    var a_now=parseFloat(document.getElementsByName('a_dana_now')[0].value);
+    var b_now=parseFloat(document.getElementsByName('b_dana_now')[0].value);
+
+    document.getElementsByName('pole')[0].value=Pole_now(a_now,b_now).toFixed(2);
+    document.getElementsByName('obw')[0].value=obwod_now(a_now,b_now).toFixed(2);
+
+    wyprowadz_pole_now.innerHTML="Pole prostokąta = "+Pole_now(a_now,b_now).toFixed(2);
+    wyprowadz_obwod_now.innerHTML="Obwód prostokąta = "+obwod_now(a_now,b_now).toFixed(2);
+}
+</script>
+</head>
+<body>
+Obliczenie pola oraz obwodu prostokąta
+<br><br>
+<form>
+Podaj a=
+<input size="6" name="a_dana_now">
+Podaj b=
+<input size="6" name="b_dana_now">
+<br><br>
+<input type="button" value="oblicz" onclick="oblicz_now()">
+<br><br>
+Pole=
+<input size="8" name="pole">
+Obw=
+<input size="8" name="obw">
+</form>
+<table>
+<tr id="wyprowadz_pole_now"></tr>
+<tr id="wyprowadz_obwod_now"></tr>
+</table>
+</body>
+</html>

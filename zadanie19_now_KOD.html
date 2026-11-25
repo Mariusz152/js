@@ -1,0 +1,38 @@
+<html>
+<body>
+<textarea cols="90" rows="30">
+<html>
+<head>
+<meta charset="UTF-8">
+</head>
+<body>
+<script type="text/javascript">
+function pole_now()
+{
+    var a_now = parseFloat(document.getElementById('dlugosc').value);
+    var b_now = a_now*a_now;
+    document.getElementById("nazwa").innerHTML = "Pole kwadratu= " + b_now.toFixed(2) + " cm^2";
+}
+
+function obwod_now()
+{
+    var a_now = parseFloat(document.getElementById('dlugosc').value);
+    var b_now = 4*a_now;
+    document.getElementById("nazwa").innerHTML = "Obwód kwadratu= " + b_now.toFixed(2) + " cm";
+}
+</script>
+
+<h1>Wszystko o KWADRACIE</h1>
+Podaj długość boku:
+<input type="text" id="dlugosc" value="podaj długość"> cm
+<br><br>
+<input type="button" name="pole" value="Oblicz pole" onclick="pole_now()">
+<br><br>
+<input type="button" name="obwod" value="Oblicz obwod" onclick="obwod_now()">
+<br><br>
+<div style="color:red;font-size:50px;" id="nazwa"></div>
+</body>
+</html>
+</textarea>
+</body>
+</html>

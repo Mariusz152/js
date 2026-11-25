@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Zadanie 20 - Mariusz Nowicki</title>
+</head>
+<body>
+<div style="color:navy;font-size:30px;">
+<script language="JavaScript">
+var xa_now=parseFloat(prompt("xa=",""));
+var ya_now=parseFloat(prompt("ya=",""));
+var xb_now=parseFloat(prompt("xb=",""));
+var yb_now=parseFloat(prompt("yb=",""));
+var xc_now=parseFloat(prompt("xc=",""));
+var yc_now=parseFloat(prompt("yc=",""));
+
+function AB_now()
+{
+    var wynik=Math.sqrt(Math.pow(xb_now-xa_now,2)+Math.pow(yb_now-ya_now,2));
+    document.write("AB="+wynik.toFixed(2)+"<br>");
+}
+
+function BC_now()
+{
+    var wynik=Math.sqrt(Math.pow(xc_now-xb_now,2)+Math.pow(yc_now-yb_now,2));
+    document.write("BC="+wynik.toFixed(2)+"<br>");
+}
+
+function AC_now()
+{
+    var wynik=Math.sqrt(Math.pow(xc_now-xa_now,2)+Math.pow(yc_now-ya_now,2));
+    document.write("AC="+wynik.toFixed(2)+"<br>");
+}
+
+AB_now();
+BC_now();
+AC_now();
+</script>
+</div>
+</body>
+</html>

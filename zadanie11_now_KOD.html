@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pl-PL"> 
+     <head> 
+      <meta charset="UTF-8">
+            <title>zadanie 11 kod</title> 
+</head>  
+<body>
+
+  <textarea cols="90" rows="24"> 
+ <html>
+  <body>
+    <div style="color:red;font-size:48px;">
+      <script language="JavaScript">
+       
+       // Mariusz Nowicki   14.10.2026
+// Zadanie 11
+       
+        var D1_now = prompt("Data1=", " ");
+        var D2_now = prompt("Data2=", " ");
+        var sekund;
+        var a = parseFloat(D1_now);
+        var b = parseFloat(D2_now);
+        sekund = (a - b) * 24 * 60 * 60;
+        document.write(
+          "Ilość sekund między dniami " + a + " i " + b + " = " + sekund + " sekund<br>"
+        );
+
+        function okno_zamknij_nowicki() {
+          window.close();
+        }
+      </script>
+    </div>
+    <input type="button" value="zamknij okno" onclick="okno_zamknij_nowicki()" />
+  </body>
+</html>
+
+
+  </textarea>

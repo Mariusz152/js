@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<head>
+<title> Użycie fukcji </title>
+<meta charset="utf-8">
+</head>
+<body>
+<div style="color:navy;font-size:50px;">
+<script language="JavaScript">
+var a=parseFloat(prompt("a=",""));
+var b=parseFloat(prompt("b=",""));
+
+function suma_now(a, b) {
+    return a + b;
+}
+
+function odejmowanie_now(a, b) {
+    return a - b;
+}
+
+function mnozenie_now(a, b) {
+    return a * b;
+}
+
+function od_kwadratu_now(a, b) {
+    document.write(a + "^2 = " + a*a + "<br>");
+    document.write(b + "^2 = " + b*b + "<br>");
+}
+
+function reszta_z_dzielenia_a_przez_b_now(a, b) {
+    return a % b;
+}
+
+document.write("suma=" + suma_now(a,b) + "<br>");
+document.write("odejmowanie=" + odejmowanie_now(a,b) + "<br>");
+document.write("mnozenie=" + mnozenie_now(a,b) + "<br>");
+od_kwadratu_now(a,b);
+document.write("reszta z dzielenia=" + reszta_z_dzielenia_a_przez_b_now(a,b) + "<br>");
+</script>
+</div>
+</body>
+</html>
